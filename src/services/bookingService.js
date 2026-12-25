@@ -1,9 +1,5 @@
 import { tutorConfig } from "../config/tutorConfig";
 
-/**
- * Handles booking CTA clicks.
- * Opens external booking link if configured, otherwise triggers the fallback modal.
- */
 export function handleBookingClick(sessionId, onOpenFallbackModal) {
   if (tutorConfig.bookingUrl) {
     const url = new URL(tutorConfig.bookingUrl);
